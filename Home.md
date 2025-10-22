@@ -20,10 +20,10 @@
 ## 🛠 기술 스택
 
 ### Core
-- **React 18** - UI 라이브러리
-- **Vite 5** - 빌드 도구 및 개발 서버
-- **React Router** - 클라이언트 사이드 라우팅
-- **Axios** - HTTP 클라이언트
+- **React 19.1** - UI 라이브러리
+- **Vite 7** (Rolldown) - 빌드 도구 및 개발 서버
+- **React Router 7** - 클라이언트 사이드 라우팅
+- **Axios 1.12** - HTTP 클라이언트
 
 ### DevOps
 - **Docker** - 컨테이너화
@@ -31,9 +31,9 @@
 - **Docker Compose** - 멀티 컨테이너 관리
 
 ### Development Tools
-- **ESLint** - 코드 품질 관리
+- **ESLint 9** - 코드 품질 관리
+- **Tailwind CSS 4** - 유틸리티 기반 CSS 프레임워크
 - **VS Code** - 개발 환경
-
 ---
 
 ## 📁 프로젝트 구조
